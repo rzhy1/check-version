@@ -103,7 +103,7 @@ current_versions = {
     "gettext-tools": "1.0",
     "gmp": "6.3.0",
     "gnutls": "3.8.14",
-    "gpg-error": "1.61",
+    "gpg-error": "1.62",
     "gpgme": "2.3.1",
     "isl": "0.28",
     "libassuan": "3.0.2",
