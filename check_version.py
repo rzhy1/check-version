@@ -124,7 +124,7 @@ current_versions = {
     "openssl": "4.1.1",
     "pcre2": "10.49",
     "sqlite": "3.54.1",
-    "xz": "5.8.4",
+    "xz": "5.8.5",
     "zlib": "1.4",
     "zlib-ng": "2.3.3",
     "zstd": "1.6.0",
