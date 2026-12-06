@@ -1,4 +1,4 @@
-### <b><span style="color:black">最新更新时间: 2026-12-06 09:19:14 CST+0800</span></b> ###
+### <b><span style="color:black">最新更新时间: 2026-12-06 17:36:04 CST+0800</span></b> ###
 | 程序 | 当前版本 | 最新版本 | 状态 | 下载地址 | 备注 |
 | --- | --- | --- | --- | --- | --- |
 | binutils | 2.47 | 2.47 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/binutils/binutils-2.47.tar.xz) | musl-cross、mingw_w64 |
@@ -7,11 +7,11 @@
 | gcc | 16.2.0 | 16.2.0 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/gcc/gcc-16.2.0/gcc-16.2.0.tar.xz) | musl-cross、mingw_w64 |
 | gettext-tools | 1.0 | 1.0 | 已是最新版 | [下载链接](https://github.com/poedit/gettext-tools/releases/download/v1.0/gettext-tools-windows-1.0.zip) | aria2c0 |
 | gmp | 6.3.0 | 6.3.0 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/gmp/gmp-6.3.0.tar.xz) | wget、wget2、aria2c、musl-cross |
-| gnutls | 3.8.14 | N/A | ❌ 获取失败 | N/A | wget、wget2 |
-| gpg-error | 1.62 | N/A | ❌ 获取失败 | N/A | wget、wget2 |
-| gpgme | 2.3.1 | N/A | ❌ 获取失败 | N/A | wget、wget2 |
+| gnutls | 3.8.14 | 3.8.14 | 已是最新版 | [下载链接](https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.14.tar.xz) | wget、wget2 |
+| gpg-error | 1.62 | 1.62 | 已是最新版 | [下载链接](https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.gz) | wget、wget2 |
+| gpgme | 2.3.1 | 2.3.1 | 已是最新版 | [下载链接](https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-2.3.1.tar.bz2) | wget、wget2 |
 | isl | 0.28 | 0.28 | 已是最新版 | [下载链接](https://libisl.sourceforge.io/isl-0.28.tar.xz) | musl-cross |
-| libassuan | 3.0.2 | N/A | ❌ 获取失败 | N/A | wget、wget2 |
+| libassuan | 3.0.2 | 3.0.2 | 已是最新版 | [下载链接](https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2) | wget、wget2 |
 | libiconv | 1.19.1 | 1.19.1 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/libiconv/libiconv-1.19.1.tar.gz) | wget、wget2 |
 | libidn2 | 2.3.8 | 2.3.8 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/libidn/libidn2-2.3.8.tar.gz) | wget、wget2 |
 | libmetalink | 0.1.3 | 0.1.3 | 已是最新版 | [下载链接](https://github.com/metalink-dev/libmetalink/releases/download/release-0.1.3/libmetalink-0.1.3.tar.bz2) | wget |
