@@ -123,7 +123,7 @@ current_versions = {
     "nghttp2": "1.71.0",
     "openssl": "4.1.1",
     "pcre2": "10.49",
-    "sqlite": "3.54.1",
+    "sqlite": "3.55.0",
     "xz": "5.8.5",
     "zlib": "1.4",
     "zlib-ng": "2.3.3",
