@@ -122,7 +122,7 @@ current_versions = {
     "nettle": "4.0",
     "nghttp2": "1.71.0",
     "openssl": "4.1.1",
-    "pcre2": "10.49",
+    "pcre2": "10.50",
     "sqlite": "3.55.0",
     "xz": "5.8.5",
     "zlib": "1.4",
