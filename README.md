@@ -1,4 +1,4 @@
-### <b><span style="color:black">最新更新时间: 2026-12-19 23:30:28 CST+0800</span></b> ###
+### <b><span style="color:black">最新更新时间: 2026-12-19 23:32:41 CST+0800</span></b> ###
 | 程序 | 当前版本 | 最新版本 | 状态 | 下载地址 | 备注 |
 | --- | --- | --- | --- | --- | --- |
 | binutils | 2.47 | 2.47 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/binutils/binutils-2.47.tar.gz) | musl-cross、mingw_w64 |
@@ -32,7 +32,7 @@
 | pcre2 | 10.50 | 10.50 | 已是最新版 | [下载链接](https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.gz) | wget、wget2 |
 | sqlite | 3.55.0 | 3.55.0 | 已是最新版 | [下载链接](https://www.sqlite.org/2026/sqlite-autoconf-3550000.tar.gz) | aria2c0、aria2c、aria2c1、aria2-next |
 | xz | 5.8.5 | 5.8.5 | 已是最新版 | [下载链接](https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz) | wget2、aria2c1 |
-| zlib | 1.4 | 1.4 | 已是最新版 | [下载链接](https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz) | aria2c、aria2c0、aria2-next、musl-cross、john |
+| zlib | 1.4 | 1.4 | 已是最新版 | [下载链接](https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz) | aria2c0、aria2-next、musl-cross、john |
 | zlib-ng | 2.3.3 | 2.3.3 | 已是最新版 | [下载链接](https://github.com/zlib-ng/zlib-ng/releases/download/2.3.3/zlib-ng-win-arm64-compat.zip) | aria2c1 |
 | zstd | 1.6.0 | 1.6.0 | 已是最新版 | [下载链接](https://github.com/meta/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz) | wget2、musl-cross |
 
