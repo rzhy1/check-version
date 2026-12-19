@@ -283,7 +283,7 @@ def get_latest_version(program, proxies=None):
         download_url = get_release_asset(data, program, (".tar.gz", ".tar.xz", ".zip"))
         return latest_version, download_url
 
-        if program == "zlib":
+    elif program == "zlib":
         url = "https://api.github.com/repos/madler/zlib/releases/latest"
         response = github_api_get(url, proxies=proxies)
         data = response.json()
