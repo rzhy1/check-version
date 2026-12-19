@@ -285,8 +285,6 @@ def get_latest_version(program, proxies=None):
         url = "https://libisl.sourceforge.io/"
         response = retry(requests.get, url, proxies=proxies, program=program)
         matches = re.findall(r'href="isl-([\d.]+)\.tar\.xz"', response.text)
-        if not matches:
-            return current_versions["isl"], f"https://libisl.sourceforge.io/isl-{current_versions['isl']}.tar.xz"
         latest_version = max_versioned_match(matches, program)
         download_url = f"https://libisl.sourceforge.io/isl-{latest_version}.tar.xz"
         return latest_version, download_url
@@ -322,11 +320,9 @@ def get_latest_version(program, proxies=None):
         url = f"{GNU_MIRROR}/gcc/"
         response = retry(requests.get, url, proxies=proxies, program=program)
         matches = re.findall(r'href="gcc-([0-9.]+)/"', response.text)
-        if not matches:
-            return current_versions["gcc"], f"{GNU_MIRROR}/gcc/gcc-{current_versions['gcc']}/gcc-{current_versions['gcc']}.tar.xz"
         version_matches = [m for m in matches if re.match(r"^\d+(\.\d+)+$", m)]
         if not version_matches:
-            return current_versions["gcc"], f"{GNU_MIRROR}/gcc/gcc-{current_versions['gcc']}/gcc-{current_versions['gcc']}.tar.xz"
+            raise ValueError("gcc: GNU 镜像目录中未找到有效版本目录")
         latest_version = max(version_matches, key=version.parse)
         download_url = f"{GNU_MIRROR}/gcc/gcc-{latest_version}/gcc-{latest_version}.tar.xz"
         return latest_version, download_url
@@ -431,9 +427,6 @@ def get_latest_version(program, proxies=None):
         base_url = "https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/"
         response = retry(requests.get, base_url, proxies=proxies, program=program)
         matches = re.findall(r'href="libressl-([0-9.]+)\.tar\.gz"', response.text)
-        if not matches:
-            cur = current_versions["libressl"]
-            return cur, f"{base_url}libressl-{cur}.tar.gz"
         latest_version = max_versioned_match(matches, program)
         download_url = f"{base_url}libressl-{latest_version}.tar.gz"
         return latest_version, download_url
@@ -460,13 +453,7 @@ def get_latest_version(program, proxies=None):
         data = response.json()
         tag_name = data["tag_name"]
         latest_version = strip_tag_prefix(tag_name, "openssl-")
-        download_url = None
-        for asset in data["assets"]:
-            if asset["name"].endswith(".tar.gz"):
-                download_url = asset["browser_download_url"]
-                break
-        if not download_url:
-            raise ValueError("Could not find the .tar.gz source archive in OpenSSL release assets.")
+        download_url = get_release_asset(data, program, (".tar.gz",))
         return latest_version, download_url
 
     elif program == "libmetalink":
@@ -482,13 +469,11 @@ def get_latest_version(program, proxies=None):
         response = retry(requests.get, base_url, proxies=proxies, program=program)
         version_dir_matches = re.findall(r'href="v([\d.]+)"', response.text)
         if not version_dir_matches:
-            return current_versions["gnutls"], f"https://www.gnupg.org/ftp/gcrypt/gnutls/gnutls-{current_versions['gnutls']}.tar.xz"
+            raise ValueError("gnutls: 上游目录未找到版本目录")
         latest_version_dir = max(version_dir_matches, key=version.parse)
         version_url = base_url + f"v{latest_version_dir}/"
         version_response = retry(requests.get, version_url, proxies=proxies, program=program)
         matches = re.findall(r'href="gnutls-([\d.]+)\.tar\.xz"', version_response.text)
-        if not matches:
-            return current_versions["gnutls"], f"https://www.gnupg.org/ftp/gcrypt/gnutls/gnutls-{current_versions['gnutls']}.tar.xz"
         latest_version = max_versioned_match(matches, program)
         download_url = f"https://www.gnupg.org/ftp/gcrypt/gnutls/v{latest_version_dir}/gnutls-{latest_version}.tar.xz"
         return latest_version, download_url
