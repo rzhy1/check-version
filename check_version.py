@@ -123,6 +123,7 @@ GNU_MIRROR = "https://ftpmirror.gnu.org"
 # ========== 版本与应用环境定义 ==========
 current_versions = {
     "binutils": "2.47",
+    "boost": "1.93.0",
     "c-ares": "1.34.9",
     "expat": "2.11.0",
     "gcc": "16.2.0",
@@ -143,6 +144,7 @@ current_versions = {
     "libtasn1": "4.21.0",
     "libunistring": "1.5",
     "libxml2": "2.15.4",
+    "libtorrent": "2.1.3",
     "mpc": "1.4.1",
     "mpfr": "4.2.2",
     "nettle": "4.0",
@@ -158,6 +160,7 @@ current_versions = {
 
 program_environments = {
     "binutils": "musl-cross、mingw_w64",
+    "boost": "aria2-next",
     "c-ares": "wget、aria2c0、aria2c、aria2c1",
     "expat": "wget、aria2c0、aria2c、aria2-next",
     "gcc": "musl-cross、mingw_w64",
@@ -178,6 +181,7 @@ program_environments = {
     "libtasn1": "wget、wget2",
     "libunistring": "wget、wget2",
     "libxml2": "aria2c1",
+    "libtorrent": "aria2-next",
     "mpc": "musl-cross",
     "mpfr": "musl-cross",
     "nettle": "wget、wget2",
@@ -256,7 +260,30 @@ def github_api_get(url, proxies=None, timeout=(10, 20), max_retries=2, delay=1):
 
 # ========== 版本获取函数 ==========
 def get_latest_version(program, proxies=None):
-    if program == "zlib":
+    if program == "boost":
+        url = "https://www.boost.org/users/download/"
+        response = retry(requests.get, url, proxies=proxies, program=program)
+        matches = re.findall(r"boost[_-](\d+)[._](\d+)[._](\d+)", response.text, re.IGNORECASE)
+        if not matches:
+            raise ValueError("Boost: 下载页面未匹配到版本号")
+        latest_parts = max(matches, key=lambda x: version.parse(".".join(x)))
+        latest_version = ".".join(latest_parts)
+        boost_tag = "_".join(latest_parts)
+        download_url = f"https://archives.boost.io/release/{latest_version}/source/boost_{boost_tag}.tar.gz"
+        return latest_version, download_url
+
+    elif program == "libtorrent":
+        url = "https://api.github.com/repos/arvidn/libtorrent/releases/latest"
+        response = github_api_get(url, proxies=proxies)
+        data = response.json()
+        tag_name = data.get("tag_name")
+        if not tag_name:
+            raise ValueError("libtorrent: GitHub Release 缺少 tag_name")
+        latest_version = strip_tag_prefix(tag_name, "v")
+        download_url = get_release_asset(data, program, (".tar.gz", ".tar.xz", ".zip"))
+        return latest_version, download_url
+
+        if program == "zlib":
         url = "https://api.github.com/repos/madler/zlib/releases/latest"
         response = github_api_get(url, proxies=proxies)
         data = response.json()
