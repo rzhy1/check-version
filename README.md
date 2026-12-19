@@ -1,7 +1,8 @@
-### <b><span style="color:black">最新更新时间: 2026-12-19 23:27:33 CST+0800</span></b> ###
+### <b><span style="color:black">最新更新时间: 2026-12-19 23:30:28 CST+0800</span></b> ###
 | 程序 | 当前版本 | 最新版本 | 状态 | 下载地址 | 备注 |
 | --- | --- | --- | --- | --- | --- |
 | binutils | 2.47 | 2.47 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/binutils/binutils-2.47.tar.gz) | musl-cross、mingw_w64 |
+| boost | 1.93.0 | 1.93.0 | 已是最新版 | [下载链接](https://archives.boost.io/release/1.93.0/source/boost_1_93_0.tar.gz) | aria2-next |
 | c-ares | 1.34.9 | 1.34.9 | 已是最新版 | [下载链接](https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz) | wget、aria2c0、aria2c、aria2c1 |
 | expat | 2.11.0 | 2.11.0 | 已是最新版 | [下载链接](https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.gz) | wget、aria2c0、aria2c、aria2-next |
 | gcc | 16.2.0 | 16.2.0 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/gcc/gcc-16.2.0/gcc-16.2.0.tar.xz) | musl-cross、mingw_w64 |
@@ -20,6 +21,7 @@
 | libressl | 4.4.1 | 4.4.1 | 已是最新版 | [下载链接](https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-4.4.1.tar.gz) | aria2c0 |
 | libssh2 | 1.11.1 | 1.11.1 | 已是最新版 | [下载链接](https://libssh2.org/download/libssh2-1.11.1.tar.gz) | aria2c0、aria2c、aria2c1 |
 | libtasn1 | 4.21.0 | 4.21.0 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/libtasn1/libtasn1-4.21.0.tar.gz) | wget、wget2 |
+| libtorrent | 2.1.3 | 2.1.3 | 已是最新版 | [下载链接](https://github.com/arvidn/libtorrent/releases/download/v2.1.3/libtorrent-rasterbar-2.1.3.tar.gz) | aria2-next |
 | libunistring | 1.5 | 1.5 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/libunistring/libunistring-1.5.tar.gz) | wget、wget2 |
 | libxml2 | 2.15.4 | 2.15.4 | 已是最新版 | [下载链接](https://download.gnome.org/sources/libxml2/2.15/libxml2-2.15.4.tar.xz) | aria2c1 |
 | mpc | 1.4.1 | 1.4.1 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/mpc/mpc-1.4.1.tar.xz) | musl-cross |
