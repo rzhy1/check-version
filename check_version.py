@@ -148,7 +148,7 @@ current_versions = {
     "mpc": "1.4.1",
     "mpfr": "4.2.2",
     "nettle": "4.0",
-    "nghttp2": "1.71.0",
+    "nghttp2": "1.72.0",
     "openssl": "4.1.1",
     "pcre2": "10.50",
     "sqlite": "3.55.0",
