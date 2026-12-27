@@ -1,4 +1,4 @@
-### <b><span style="color:black">最新更新时间: 2026-12-27 05:10:18 CST+0800</span></b> ###
+### <b><span style="color:black">最新更新时间: 2026-12-27 08:28:12 CST+0800</span></b> ###
 | 程序 | 当前版本 | 最新版本 | 状态 | 下载地址 | 备注 |
 | --- | --- | --- | --- | --- | --- |
 | binutils | 2.47 | 2.47 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/binutils/binutils-2.47.tar.gz) | musl-cross、mingw_w64 |
@@ -11,7 +11,7 @@
 | gnutls | 3.8.14 | 3.8.14 | 已是最新版 | [下载链接](https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.14.tar.xz) | wget、wget2 |
 | gpg-error | 1.62 | 1.62 | 已是最新版 | [下载链接](https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.gz) | wget、wget2 |
 | gpgme | 2.3.1 | 2.3.1 | 已是最新版 | [下载链接](https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-2.3.1.tar.bz2) | wget、wget2 |
-| isl | 0.28 | 0.28.1 | 🔴🔴 需更新 | [下载链接](https://libisl.sourceforge.io/isl-0.28.1.tar.xz) | musl-cross |
+| isl | 0.28.1 | 0.28.1 | 已是最新版 | [下载链接](https://libisl.sourceforge.io/isl-0.28.1.tar.xz) | musl-cross |
 | libassuan | 3.0.2 | 3.0.2 | 已是最新版 | [下载链接](https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2) | wget、wget2 |
 | libiconv | 1.19.1 | 1.19.1 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/libiconv/libiconv-1.19.1.tar.gz) | wget、wget2 |
 | libidn2 | 2.3.8 | 2.3.8 | 已是最新版 | [下载链接](https://ftpmirror.gnu.org/libidn/libidn2-2.3.8.tar.gz) | wget、wget2 |
@@ -35,3 +35,5 @@
 | zlib | 1.4 | 1.4 | 已是最新版 | [下载链接](https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz) | aria2c0、aria2-next、musl-cross、john |
 | zlib-ng | 2.3.3 | 2.3.3 | 已是最新版 | [下载链接](https://github.com/zlib-ng/zlib-ng/releases/download/2.3.3/zlib-ng-win-arm64-compat.zip) | aria2c1 |
 | zstd | 1.6.0 | 1.6.0 | 已是最新版 | [下载链接](https://github.com/meta/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz) | wget2、musl-cross |
+
+- 检测结束，所有程序都没有更新的版本
