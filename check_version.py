@@ -132,7 +132,7 @@ current_versions = {
     "gnutls": "3.8.14",
     "gpg-error": "1.62",
     "gpgme": "2.3.1",
-    "isl": "0.28",
+    "isl": "0.28.1",
     "libassuan": "3.0.2",
     "libiconv": "1.19.1",
     "libidn2": "2.3.8",
